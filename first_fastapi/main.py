@@ -3,12 +3,13 @@ import uvicorn
 from pathlib import Path
 import sys
 import uvicorn
+import asyncio
 
 # Point Python to the "src/first_fastapi" folder
 target_dir = Path(__file__).resolve().parent / "src" / "first_fastapi"
 sys.path.insert(0, str(target_dir))
 
-#from pydantic.v1 import validator
+# from pydantic.v1 import validator
 #
 # app = FastAPI()
 # PASSWORD_REGEX = r'^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[!@#$%^&*(),.?":{}|<>])\S{8,64}$'
@@ -60,5 +61,5 @@ sys.path.insert(0, str(target_dir))
 # async def say_hello(name: str):
 #     return {"message": f"Hello {name}"}
 
-if __name__ == '__main__':
-    uvicorn.run("app:app",host='localhost',reload=True)
+if __name__ == "__main__":
+    uvicorn.run("app:app", host="localhost", reload=True)
