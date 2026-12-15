@@ -1,0 +1,3 @@
+﻿,Percent_Person_WithHighBloodPressure,Percent_Person_WithMentalHealthNotGood,Percent_Person_Obesity,Count_Person,Percent_Person_PhysicalInactivity,Percent_Person_SleepLessThan7Hours,Commute_Time,Median_Income_Person,Count_Person_NoHealthInsurance,Percent_Person_WithHighCholesterol,Percent_NoHealthInsurance
+min,20.7,8.3,15.3,44743,12.9,24.5,5.062197143,15450,1080,24.1,0.012145339
+range,26.6,11.3,33.8,8759447,32.5,25.6,16.0653246,64874,629017,10,0.29609025

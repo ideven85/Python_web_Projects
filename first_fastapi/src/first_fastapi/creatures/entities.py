@@ -20,3 +20,7 @@ class Creature(Base):
     description: str
     aka: str
 
+
+class User(Base):
+    name:str
+    password:str
